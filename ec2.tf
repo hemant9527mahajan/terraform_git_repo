@@ -69,7 +69,7 @@ resource "aws_instance" "my_instance" {
         volume_type = "gp3"
      }
      tags = {
-        Name = "demo"
+        Name = "TWS-Shubham-bhau-junoon-automate"
      }
 
 }
